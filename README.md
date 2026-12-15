@@ -163,3 +163,7 @@ curl https://<username>-hermes.hf.space/v1/chat/completions \
 
 [ARCHITECTURE.MD](ARCHITECTURE.MD) — request lifecycle, memory flow, file layout, network diagram.
 [AGENTS.md](AGENTS.md) — internal notes for working on this repo with an AI agent.
+
+## Write-up
+
+[I Built a Second-Brain AI Agent That Costs ₹0 a Month. Here's the Whole Stack](https://medium.com/@nijeesh10th/i-built-a-second-brain-ai-agent-that-costs-0-a-month-heres-the-whole-stack-d78c558da602)
